@@ -1,3 +1,3 @@
 locals {
-  bucket_name = "${var.bucket_prefix}-data-bucket-${var.environment}"
+  bucket_name = "${var.bucket_prefix}-updated-data-bucket-${var.environment}"
 }
